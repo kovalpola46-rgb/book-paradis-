@@ -1,0 +1,95 @@
+!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Книжковий Рай</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #6b4f4f;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        nav {
+            background-color: #a47551;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #6b4f4f;
+        }
+        footer {
+            background-color: #6b4f4f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        button {
+            background-color: #a47551;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📚 Книжковий Рай</h1>
+    <p>Місце, де книги оживають</p>
+</header>
+
+<nav>
+    <a href="#about">Про нас</a>
+    <a href="#books">Книги</a>
+    <a href="#contact">Контакти</a>
+</nav>
+
+<section id="about">
+    <h2>Про нас</h2>
+    <p>«Книжковий Рай» — це онлайн-магазин для всіх, хто любить читати.
+       У нас ви знайдете книги для дітей, підлітків та дорослих.</p>
+</section>
+
+<section id="books">
+    <h2>Наші книги</h2>
+    <ul>
+        <li>📘 Пригодницькі книги</li>
+        <li>📗 Фантастика</li>
+        <li>📙 Навчальна література</li>
+        <li>📕 Класика</li>
+    </ul>
+    <button>Переглянути каталог</button>
+</section>
+
+<section id="contact">
+    <h2>Контакти</h2>
+    <p>Email: bookparadise@gmail.com</p>
+    <p>Телефон: +380 00 000 00 00</p>
+</section>
+
+<footer>
+    <p>© 2025 Книжковий Рай</p>
+</footer>
+
+</body>
+</html>
